@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "debug": "^4.4.3",
-    "strtok3": "^10.8.0",
+    "strtok3": "^10.9.0",
     "token-types": "^6.2.0"
   },
   "repository": {
