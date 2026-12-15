@@ -1,4 +1,4 @@
-import initDebug from 'debug';
+import { createDebug } from 'obug';
 import { createTokenizerView, type IGetToken, type IRandomAccessTokenizer, type ITokenizer } from 'strtok3/core';
 import { StringType, UINT32_LE } from 'token-types';
 import { type ZipHandlerOptions, ZipLimitError, type ZipProcessingLimits } from './ZipLimitError.js';
@@ -25,7 +25,7 @@ function signatureToArray(signature: number): Uint8Array {
   return signatureBytes;
 }
 
-const debug = initDebug('tokenizer:inflate');
+const debug = createDebug('tokenizer:inflate');
 
 const syncBufferSize = 256 * 1024;
 

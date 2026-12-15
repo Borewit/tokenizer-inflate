@@ -8,9 +8,9 @@ import { Readable } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 import type { GetObjectCommand } from '@aws-sdk/client-s3';
 
-import initDebug from 'debug';
+import { createDebug } from 'obug';
 
-const debug = initDebug('tokenizer:inflate:s3');
+const debug = createDebug('tokenizer:inflate:s3');
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const fixturePath = join(__dirname, 'fixture');
